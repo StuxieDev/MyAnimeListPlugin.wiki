@@ -9,7 +9,7 @@ Sync updates your **MyAnimeList** list as you watch in Jellyfin.
 | Manual Sync from Jellyfin | Yes | No | No |
 
 You can already link accounts on all six sites, but only MyAnimeList is updated as you watch. The others are on the [roadmap](https://github.com/StuxieDev/MyAnimeListPlugin/blob/main/ROADMAP.md).
- Set up [[Metadata Setup|metadata]] first: sync finds each anime through the MyAnimeList ID the metadata puts on its season or movie.
+ Set up [[metadata|Metadata Setup]] first: sync finds each anime through the MyAnimeList ID the metadata puts on its season or movie.
 
 ## Quick start
 

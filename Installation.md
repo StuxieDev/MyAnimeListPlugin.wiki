@@ -10,7 +10,7 @@
    https://github.com/StuxieDev/MyAnimeListPlugin/releases/latest/download/manifest.json
    ```
 2. Open the **Catalogue**, install **MyAnimeList**, and restart Jellyfin.
-3. Set up [[Metadata Setup|metadata]] first, then [[Sync Setup|sync]] if you want it. Sync relies on the metadata.
+3. Set up [[metadata|Metadata Setup]] first, then [[sync|Sync Setup]] if you want it. Sync relies on the metadata.
 
 ## Moving from ryandash's MyAnimeList and MyAnimeList-Sync, or vosmiic's Ani-Sync
 
